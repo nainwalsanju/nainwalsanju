@@ -1,37 +1,25 @@
-## Hey 👋, This is Sanjay Nainwal
-[![Gmail Badge](https://img.shields.io/badge/-sanjaynainwal129@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:sanjaynainwal129@gmail.com)](mailto:sanjaynainwal129@gmail.com) 
-[![Linkedin Badge](https://img.shields.io/badge/-sanjaynainwal-0072b1?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/sanjay-nainwal/)](https://www.linkedin.com/in/sanjay-nainwal/) 
-[![Github Badge](https://img.shields.io/badge/-nainwalsanju-grey?style=flat&logo=github&logoColor=white&link=https://github.com/nainwalsanju/)](https://www.github.com/nainwalsanju/) 
-[![Portfolio Badge](https://img.shields.io/badge/portfolio-web-blue?style=flat&link=https://sanjaynainwal.vercel.app//)](https://sanjaynainwal.vercel.app/) 
-[![Twitter Badge](https://img.shields.io/badge/-sanjay__nainwal-00acee?style=flat&logo=twitter&logoColor=white&link=https://twitter.com/sanjay__nainwal/)](https://www.twitter.com/sanjay__nainwal/)
-<!--[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=comfortaa&color=%23F77B93&size=25&height=40&lines=Nice+to+e-meet+you!;I'm+a+Software+Engineer;%3F)](https://git.io/typing-svg)-->
-<!--
-<p align="left">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)](https://github.com/piyushsuthar/github-readme-quotes" />
-</p>
--->
+# Sanjay Nainwal
 
-<p align='left'>I'm Sanjay Nainwal, a passionate full-stack developer with a knack for crafting innovative web applications. My expertise in Java, WebRTC, Spring Framework, and AI/ML fuels my ability to tackle complex challenges and deliver exceptional results.
+Senior Software Engineer at Flexera, working on Kubernetes autoscaling and lower cloud bills (Spot Ocean and Spot Console), and on AI agents the engineering teams use. Before that I owned a payment platform at BharatPe with more than 50 million transactions a day. I live in Dehradun, India, and work remotely.
 
-Proficient in API design and a champion of agile collaboration, I bring diverse experience building efficient anomaly detectors, image processing solutions, and secure network systems.
+**[Website](https://sanjaynainwal.vercel.app/?utm_source=github&utm_medium=profile)** · **[Resume](https://sanjaynainwal.vercel.app/resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/sanjay-nainwal/)** · **[Email me](https://sanjaynainwal.vercel.app/?utm_source=github&utm_medium=profile#contact)** · [Stack Overflow](https://stackoverflow.com/users/12658226/sanjay-nainwal) · [X](https://twitter.com/sanjay__nainwal)
 
-A fast learner thriving in dynamic environments, I'm constantly seeking new technologies and opportunities to contribute. This GitHub profile showcases my journey, code, and desire to learn alongside the developer community..</p><p align='left'><b> You can view my resume <a href='https://drive.google.com/file/d/1kLdZWzTeRAAm4QtWrv2UQjHJ-H5ADOgd/view' target=_blank rel="noopener noreferrer"><u>here</u>.</a></b></p>
+## Products
 
-## Some of my Github Stats
-<p align=left> <img src=https://komarev.com/ghpvc/?username=nainwalsanju alt=nainwalsanju /> </p>
+| | What it does | Built with |
+| --- | --- | --- |
+| [PocketOps](https://pocketops-web.vercel.app) | Runs coding agents on your repo, in the cloud or on your own computer. You review, merge and deploy from a laptop or a phone | Java 21, Spring Boot, React Native, PostgreSQL, Redis |
+| [Keyralo](https://keyralo.vercel.app) | A sales desk for people who sell property, with WhatsApp, ads and property pages in one inbox | Next.js, TypeScript, Supabase |
+| [Revel](https://getrevel.vercel.app) | Things to do with people you haven't met yet: save a spot, chat, turn up, or host your own | Node.js, Express, React, PostgreSQL |
+| [Ascend](https://sanjaynainwal.vercel.app/ascend) | Finds engineering jobs, fills in the application and sends it when you say yes. Early access | Python, FastAPI, Docker |
 
-[![Github stats](https://github-readme-stats.vercel.app/api?username=nainwalsanju&show_icons=true&include_all_commits=true)]([https://github.com/nainwalsanju/github-readme-stats](https://github-readme-stats.vercel.app/api?username=nainwalsanju&show_icons=true&include_all_commits=true))[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nainwalsanju&layout=compact)](https://github-readme-stats.vercel.app/api/top-langs/?username=nainwalsanju&layout=compact)
+## Open source
 
+- [MemLink](https://github.com/nainwalsanju/memlink-public): runs a job on a second computer you trust, over SSH, and brings back the logs and files. Rust.
+- [text2prompt](https://github.com/nainwalsanju/text2prompt): turns a rough idea into a full prompt from the Mac menu bar, using Apple's on-device model. Python.
+- [VoiceCode](https://github.com/nainwalsanju/VoiceCode): a desktop app for talking to coding agents. Tauri, React, FastAPI, Whisper.
+- [This website](https://github.com/nainwalsanju/sanjay-portfolio): plain files with nothing to build.
 
-| Professional Streak                             | Personal Projects' Streak                           |
-|-------------------------------------------------|-----------------------------------------------------|
-| [![Github streak](https://github-readme-streak-stats.herokuapp.com/?user=sanjaynainwal&layout=compact)](https://github.com/sanjaynainwal/github-readme-stats) | [![Github streak](https://github-readme-streak-stats.herokuapp.com/?user=nainwalsanju&layout=compact)](https://github.com/nainwalsanju/github-readme-stats) |
+## What I work with
 
-<!--
-### Professional Streak
-[![Github streak](https://github-readme-streak-stats.herokuapp.com/?user=sanjaynainwal&layout=compact)]([https://github.com/sanjaynainwal/github-readme-stats](https://github-readme-streak-stats.herokuapp.com/?user=sanjaynainwal&layout=compact))
-### Personal Projects' Streak
-[![Github streak](https://github-readme-streak-stats.herokuapp.com/?user=nainwalsanju&layout=compact)]([https://github.com/nainwalsanju/github-readme-stats](https://github-readme-streak-stats.herokuapp.com/?user=nainwalsanju&layout=compact))
-</br>
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nainwalsanju&layout=compact)](https://github-readme-stats.vercel.app/api/top-langs/?username=nainwalsanju&layout=compact)
--->
+Java, Spring Boot, Python, TypeScript, Node.js, Kafka, PostgreSQL, Aurora, MySQL, Redis, AWS, Kubernetes, Docker and Terraform.
